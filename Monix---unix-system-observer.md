@@ -1,0 +1,6 @@
+- check free RAM memory
+- check free disk space
+- check log file and scan for some words Ex: "Fatal error" , "Segmentation fault"
+- json config file
+- rest client
+- log file
